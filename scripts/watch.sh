@@ -1,0 +1,1 @@
+bun x tsdown --watch

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://misojs.dev/miso.schema.json",
+  "packageManager": true,
+  "scripts": "./scripts",
+  "tui": "tabbed"
+}

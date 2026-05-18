@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# Node
+node_modules/
+*.log
+*.tsbuildinfo
+
+# Tool caches
+.turbo/
+.cache/
+.rollup.cache/
+.rolldown-cache/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+.agents
+.claude
+skills-lock.json
+
+# Do NOT ignore plugins/ — built artifacts are committed.
